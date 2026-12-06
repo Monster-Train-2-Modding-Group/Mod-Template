@@ -24,3 +24,8 @@
 ## Credits
 
 - Thanks to the Monster-Train-2-Modding-Group
+
+## Contact
+
+Where to file bugs or leave feedback? Please list a location, like a github repository, or join the discord server
+https://discord.com/invite/6qBCCMU8vP and make a thread in the #mt2-modding channel for feedback.
