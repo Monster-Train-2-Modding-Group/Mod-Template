@@ -41,5 +41,6 @@ jobs:
       - name: Build generated C# project
         run: |
           cd /tmp/generated/TestMod
+          dotnet nuget update source monster-train-packages -u USERNAME -p ${{ secrets.GH_AUTH_TOKEN }} --store-password-in-clear-text
           dotnet restore
           dotnet build --configuration Release --no-restore
