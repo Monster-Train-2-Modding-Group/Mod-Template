@@ -1,5 +1,6 @@
 ﻿using BepInEx;
 using BepInEx.Logging;
+using TrainworksReloaded.Base;
 using TrainworksReloaded.Core;
 using TrainworksReloaded.Core.Extensions;
 using System.Reflection;
@@ -95,11 +96,15 @@ namespace {{cookiecutter.__project_slug}}.Plugin
                 ctx =>
                 {
                    // Example: Wire a custom CharacterTrigger (Requires Conductor -> using Conductor.Extensions)
-                   // var trigger = ctx.GetCharacterTriggerEnum("MyCustomTriggerId");
+                   // See the Custom Triggers tutorial on the TrainworksReloaded wiki. 
+                   // https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/wiki/Custom-Triggers
+                   
+                    // var trigger = ctx.GetCharacterTriggerEnum("MyCustomTriggerId");
                    // trigger.SetToTriggerOnCharacterHit(MyEventFunction)
 
                    // Example: Attach a custom Unity Component to a generated Character GameObject
-                   // var myCharacter = ctx.GetCharacterArt("MyCharacterGameObjectId");
+                   
+                    // var myCharacter = ctx.GetCharacterArt("MyCharacterGameObjectId");
                    // myCharacter.AddComponent<MyAdvancedComponent>();
                 }
             );
