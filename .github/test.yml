@@ -1,0 +1,45 @@
+name: Test Cookiecutter Template
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-generation-and-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout template
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install cookiecutter
+        run: pip install cookiecutter
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x' # Match the TargetFramework in your .csproj
+
+      - name: Generate project from template
+        run: |
+          mkdir -p /tmp/generated
+          cookiecutter . --no-input -o /tmp/generated \
+            project_name="TestMod" \
+            description="com.test.mod" \
+            author="Test" \
+            mod_namespace="lol" \
+            generate_minimal_clan="yes" \
+            enable_harmony_patching="yes"
+
+      - name: Build generated C# project
+        run: |
+          cd /tmp/generated/TestMod
+          dotnet restore
+          dotnet build --configuration Release --no-restore
