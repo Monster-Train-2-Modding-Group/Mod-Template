@@ -2,7 +2,7 @@
 using BepInEx.Logging;
 using TrainworksReloaded.Core;
 using TrainworksReloaded.Core.Extensions;
-using System.Reflection
+using System.Reflection;
 {% if cookiecutter.enable_harmony_patching == 'yes' %}
 using HarmonyLib;
 {% endif %}
