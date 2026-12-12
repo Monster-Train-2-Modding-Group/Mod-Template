@@ -6,11 +6,13 @@ on:
       - main
     paths:
       - {{cookiecutter.__project_slug}}.Plugin/json/**
+      - .github/workflows/validate.yml
   pull_request:
     branches:
       - main
     paths:
       - {{cookiecutter.__project_slug}}.Plugin/json/**
+      - .github/workflows/validate.yml
 
 jobs:
   validate:
