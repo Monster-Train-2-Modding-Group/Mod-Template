@@ -21,10 +21,10 @@ jobs:
       uses: actions/checkout@v4
 
     - name: Install check-jsonschema
-      run: pip install check-jsonschema
+      run: pip install check-jsonschema json5
 
     - name: Validate JSON Schema
       shell: bash
       run: |
         shopt -s globstar
-        check-jsonschema {{cookiecutter.__project_slug}}.Plugin/json/**/*.json --schemafile https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json
+        check-jsonschema --force-filetype json5 {{cookiecutter.__project_slug}}.Plugin/json/**/*.json --schemafile https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json

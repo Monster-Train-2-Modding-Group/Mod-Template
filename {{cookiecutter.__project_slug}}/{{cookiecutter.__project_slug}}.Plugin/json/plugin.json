@@ -1,5 +1,6 @@
 {
     "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+    // Override the card Firestarter to make it cost 0. rename it to Gas Cannister, change its artwork, add Consume (defined in global.json) and Deal 5 damage to a selected character on any team.
     "cards": [
         {
             "id": "StarterFireStarter",

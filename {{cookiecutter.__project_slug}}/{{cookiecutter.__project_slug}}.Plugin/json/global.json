@@ -1,5 +1,7 @@
 {
   "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  // Note that comments are supported in JSON files.
+  // Global list of traits that can be easily reused on various cards without having to redefine a trait per each card.
   "traits": [
     {
       "id": "Consume",
