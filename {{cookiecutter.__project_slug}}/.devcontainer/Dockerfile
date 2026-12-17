@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/dotnet:1-9.0-bookworm
+FROM mcr.microsoft.com/devcontainers/dotnet:1-10.0
 
 # Yarn's Debian repo key has expired (EXPKEYSIG ...) and breaks apt-get update.
 # Remove the Yarn apt source so devcontainer features (common-utils) can install.
