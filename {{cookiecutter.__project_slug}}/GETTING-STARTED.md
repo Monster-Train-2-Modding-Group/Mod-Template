@@ -2,7 +2,7 @@
 
 ## On usage of AI/LLMs
 
-We strongly discourage usage of generative AI/LLMs to generate JSON content or code wholesale, especially if you are **not proficient** with programming. 
+We **strongly discourage** usage of generative AI/LLMs to generate JSON content or code wholesale, especially if you are **not proficient** with programming. 
 
 In our experience, AI will routinely:
 
@@ -11,7 +11,7 @@ In our experience, AI will routinely:
 * Cause perfomance issues, or produce more code than required.
 * Produce brittle, brute-forced logic that introduces game-breaking bugs such as corrupting replay or causes hard to trace conflicts among mods.
 
-If you choose to use AI for strictly limit the scope to schema-compliant JSON. Feed it the official JSON schema (https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json) and documentation(https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/wiki/Base-Game-Card-Effect-Reference) directly.
+If you choose to use AI for strictly limit the scope to schema-compliant JSON. Feed it AGENTS.md (in this folder), the official JSON schema (https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json) and documentation(https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/wiki/Base-Game-Card-Effect-Reference) directly.
 Review the code it produced, or avoid it entirely if you can't read code.
 
 Avoid using AI to generate Custom Card Effects/Traits/Status Effects, generally any C# code. If you are not a programmer you can request mechanics be made for you see Getting Help below.

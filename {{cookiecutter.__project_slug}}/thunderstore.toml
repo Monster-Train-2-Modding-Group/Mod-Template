@@ -17,7 +17,7 @@ containsNsfwContent = false
 # And ensure that you are testing your mod against the latest versions.
 [package.dependencies]
 BepInEx-BepInExPack = "5.4.2100"
-MT2-Trainworks_Reloaded = "0.8.4"
+MT2-Trainworks_Reloaded = "0.8.5"
 Conductor-Conductor = "0.6.1"
 
 [build]
